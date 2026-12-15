@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-15
+
+### Changed
+
+- Bump `composer/installers` constraint from `^1.8` to `^2.4.0` (path traversal fix, GHSA-cq4x-wmwc-7frq)
+
 ## [1.1.0]
 
 ### Changed
@@ -19,6 +25,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Filter `achttienvijftien_missed_schedule_fixer_query_args` to change the query used to find scheduled
   posts.
 
-[unreleased]: https://github.com/achttienvijftien/missed-schedule-fixer/compare/1.1.0...main
+[unreleased]: https://github.com/achttienvijftien/missed-schedule-fixer/compare/1.1.1...main
+
+[1.1.1]: https://github.com/achttienvijftien/missed-schedule-fixer/compare/1.1.0...1.1.1
 
 [1.1.0]: https://github.com/achttienvijftien/missed-schedule-fixer/compare/1.0.0...1.1.0
